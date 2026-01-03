@@ -7,3 +7,10 @@
     gap: 8px;
   }
 }
+
+#secondary-nav {
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+  border-block: solid var(--stroke-color);
+}
