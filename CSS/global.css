@@ -31,6 +31,20 @@
   gap: 16px;
 }
 
+.text-2XL {
+  font: var(--h1);
+}
+
+.text-XL {
+  font: var(--h2);
+}
+
+.text-L {
+  font: var(--h3);
+}
+
+
+
 /* html {
   width: 1280px;
 } */
@@ -46,4 +60,15 @@ body {
 figure img {
   height: 100%;
   object-fit: cover;
+}
+
+.name-tag {
+  display: inline-block;
+  background-color: var(--brand-color-dark);
+  padding: 4px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font: 600 12px/160% var(--font-family);
+  letter-spacing: 0.04rem;
 }

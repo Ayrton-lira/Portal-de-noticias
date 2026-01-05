@@ -2,6 +2,10 @@
   padding: 20px 32px;
 }
 
+img {
+  height: 100%;
+}
+
 .card {
   position: relative;
   overflow: hidden;
@@ -19,11 +23,10 @@
   figcaption {
     position: absolute;
     bottom: 0;
+    padding: 24px;
   }
 
-  img {
-    height: 100%;
-  }
+
 
 
 
