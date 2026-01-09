@@ -1,0 +1,30 @@
+section nav {
+  justify-content: space-between;
+}
+
+.seemore {
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.seemore span {
+  background-image: url(/assets/SVG/ArrowRight.svg);
+  width: 16px;
+  height: 16px;
+
+
+}
+
+.seemore:hover span {
+  background-image: url(/assets/SVG/ArrowRightHover.svg);
+}
+
+figure.cardnews {
+  position: relative;
+
+  .name-tag {
+    position: absolute;
+    margin: 10px;
+  }
+}

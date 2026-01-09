@@ -1,5 +1,5 @@
-.container {
-  padding: 20px 32px;
+main {
+  border-bottom: solid var(--stroke-color);
 }
 
 img {
@@ -25,9 +25,6 @@ img {
     bottom: 0;
     padding: 24px;
   }
-
-
-
 
 
 
