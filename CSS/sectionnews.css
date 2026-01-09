@@ -2,6 +2,16 @@ section nav {
   justify-content: space-between;
 }
 
+.news {
+  height: 400px;
+  border-bottom: solid var(--stroke-color);
+}
+
+.allnews {
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr 1fr 1fr 1fr;
+}
+
 .seemore {
   justify-content: center;
   align-items: center;
@@ -16,7 +26,12 @@ section nav {
 
 }
 
+.seemore:hover a {
+  color: var(--brand-color-light);
+}
+
 .seemore:hover span {
+
   background-image: url(/assets/SVG/ArrowRightHover.svg);
 }
 
@@ -27,4 +42,10 @@ figure.cardnews {
     position: absolute;
     margin: 10px;
   }
+}
+
+figure.cardnews img {
+  /* height: 160px; */
+  max-width: 100%;
+  object-fit: cover;
 }

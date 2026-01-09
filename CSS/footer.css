@@ -1,0 +1,39 @@
+footer {
+  grid-auto-flow: column;
+  gap: 32px;
+  grid-template-columns: 1.5fr 1fr;
+
+  p {
+    font: var(--sm-text);
+    color: var(--text-color-secondary);
+
+  }
+
+  .frontcardfooter h2 {
+    font: var(--h2);
+  }
+
+  .backcardfooter h2 {
+    font: bold var(--sm-text);
+  }
+
+}
+
+.frontcardfooter {
+  display: flex;
+}
+
+.backcardfooter {
+  display: flex;
+  gap: 8px;
+}
+
+footer .frontcardfooter img {
+  width: 176px;
+  height: 176px;
+}
+
+footer .backcardfooter img {
+  width: 72px;
+  height: 72px;
+}

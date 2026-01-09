@@ -59,6 +59,10 @@ img {
 
 body {
   background-color: var(--bg-color);
+  grid-template-areas:
+    "featured featured"
+    "news news"
+    "ai aside";
 }
 
 figure img {
